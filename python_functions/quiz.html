@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title></title>
+        <style>
+            .header{
+                flex: 1;
+                display: flex;
+                align-items: center;
+            }
+            .opts{
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+                border: 1px solid black;
+                padding: 3px;
+                margin: 5px;
+                display: flex;
+            }
+            .opts:hover{
+               box-shadow: 0 0 30px rgba(0,0,0,0.3);
+               transform: scale(1.03);
+               transition:0.3s;
+           }
+
+            .qs{
+                border: 1px solid black;
+                padding: 5px;
+                margin: 5px;
+                height: 20px;
+                width: 20px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .qs.answered {
+               background-color: #28a745; /* green */
+               color: white;
+               font-weight: bold;
+           }
+           .qs.review {
+               background-color: #dc3545; /* red */
+               color: white;
+               font-weight: bold;
+           }
+
+            .qs:hover{
+               box-shadow: 0 0 30px rgba(68, 53, 53, 0.3);
+               transform: scale(1.03);
+               transition:0.3s;
+           }
+           .qs.active {
+               background-color: #0097b2;
+               color: white;
+               font-weight: bold;
+           }
+
+            .nav{
+                
+                height: 20px;
+                padding: 5px;
+                flex: 1;
+                display: flex;
+                margin: 5px;
+            }
+        </style>
+    </head>
+    <body bgcolor="#fafafa">
+        <div >
+            <div id="header" style="display: flex;border-bottom: 2px solid black;padding: 5px;margin: px;">
+                <div class="header" style="justify-content: start;">PYTHON FUNCTIONS</div>
+                <div id="timer" class="header" style="justify-content: center;font-weight: bold;font-size: larger;color: rgb(0, 0, 0);">
+                    00:00:00
+                </div>
+                <div  class="header" style="justify-content: end;">
+                    <button  id="end_test" style="background-color: rgb(215, 6, 6);font-size: large;font-weight: 500;border-radius: 6px;color: whitesmoke;height: 30px;width: 100px;display: flex;align-items: center;justify-content: center;border: none;">End Test</button>
+                </div>
+            </div>
+            <!-- content -->
+            <div id="content" style="padding: 5px;margin: 10px;display: flex;height: 70vh;">
+                <div id="qbox" style="box-shadow: 0 4px 8px rgb(231, 227, 227);padding: 5px;margin: 5px;flex: 1;"></div>
+                <div id="obox" style="padding: 5px;margin: 5px;flex: 1;"> </div>
+            </div>
+            <!-- qs navigation -->
+            <div id="qsnav" style="border: 2px dotted rgb(38, 155, 173);display: flex;">
+                <button id="qs1" class="qs" >1</button>
+                <button id="qs2" class="qs" >2</button>
+                <button id="qs3" class="qs" >3</button>
+                <button id="qs4" class="qs" >4</button>
+                <button id="qs5" class="qs" >5</button>
+                <button id="qs5" class="qs" >6</button>
+                <button id="qs5" class="qs" >7</button>
+                <button id="qs5" class="qs" >8</button>
+                <button id="qs5" class="qs" >9</button>
+                <button id="qs5" class="qs" >10</button>
+                <button id="qs1" class="qs" >11</button>
+                <button id="qs2" class="qs" >12</button>
+                <button id="qs3" class="qs" >13</button>
+                <button id="qs4" class="qs" >14</button>
+                <button id="qs5" class="qs" >15</button>
+                <button id="qs5" class="qs" >16</button>
+                <button id="qs5" class="qs" >17</button>
+                <button id="qs5" class="qs" >18</button>
+                <button id="qs5" class="qs" >19</button>
+                <button id="qs5" class="qs" >20</button>
+                <button id="qs1" class="qs" >21</button>
+                <button id="qs2" class="qs" >22</button>
+                <button id="qs3" class="qs" >23</button>
+                <button id="qs4" class="qs" >24</button>
+                <button id="qs5" class="qs" >25</button>
+                <button id="qs5" class="qs" >26</button>
+                <button id="qs5" class="qs" >27</button>
+                <button id="qs5" class="qs" >28</button>
+                <button id="qs5" class="qs" >29</button>
+                <button id="qs5" class="qs" >30</button>
+            </div>
+            <!-- navigation -->
+            <div id="nav" style="display: flex;margin: 5px;padding: 5px;">
+                <div id="pq" class="nav" style="justify-content: start;"><button style="font-weight: bolder;background-color: rgb(36, 97, 100);color: white;border: 1px solid black;height: 20px;">Previous Question</button></div>
+                <div id="mr" class="nav" style="justify-content: center;"><button style="font-weight: bolder;background-color: white;color: rgb(36, 97, 100);border: 1px solid black;height: 20px;">Mark for review</button></div>
+                <div id="nq" class="nav" style="justify-content: end;"><button style="font-weight: bolder;background-color: rgb(36, 97, 100);color: white;border: 1px solid black;height: 20px;">Next Question</button></div>
+            </div>
+        </div>
+        <script src="quiz.js"></script>
+    </body>
+</html>
+
+
+
